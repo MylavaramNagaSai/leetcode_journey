@@ -549,6 +549,7 @@ This is my personal repository to track and share my journey solving LeetCode pr
 | [1006-vowel-spellchecker](https://github.com/MylavaramSaei/leetcode_journey/tree/master/1006-vowel-spellchecker) |
 | [1264-maximum-number-of-words-you-can-type](https://github.com/MylavaramSaei/leetcode_journey/tree/master/1264-maximum-number-of-words-you-can-type) |
 | [1636-number-of-substrings-with-only-1s](https://github.com/MylavaramNagaSai/leetcode_journey/tree/master/1636-number-of-substrings-with-only-1s) |
+| [1844-replace-all-digits-with-characters](https://github.com/MylavaramNagaSai/leetcode_journey/tree/master/1844-replace-all-digits-with-characters) |
 | [2429-design-a-food-rating-system](https://github.com/MylavaramSaei/leetcode_journey/tree/master/2429-design-a-food-rating-system) |
 | [3462-vowels-game-in-a-string](https://github.com/MylavaramSaei/leetcode_journey/tree/master/3462-vowels-game-in-a-string) |
 | [3479-count-the-number-of-substrings-with-dominant-ones](https://github.com/MylavaramNagaSai/leetcode_journey/tree/master/3479-count-the-number-of-substrings-with-dominant-ones) |
