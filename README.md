@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,100:1C2430&height=175&section=header&text=LEETCODE%20JOURNEY&fontSize=38&fontColor=F0F6FC&fontAlignY=42&desc=Algorithmic%20Engineering%20%E2%80%A2%20Data%20Structures%20%E2%80%A2%20Complexity%20Optimization&descSize=14&descAlignY=66" width="100%" alt="LeetCode Journey Banner" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,100:1C2430&height=175&section=header&text=LEETCODE%20JOURNEY&fontSize=38&fontColor=F0F6FC&fontAlignY=42&desc=Algorithmic%20Engineering%20%E2%80%A2%20Data%20Structures%20%E2%80%A2%20Complexity%20Optimization&descSize=14&descAlignY=66&animation=fadeIn" width="100%" alt="LeetCode Journey Banner" />
+
+<br />
+
+<a href="https://github.com/MylavaramNagaSai">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=FFA116&center=true&vCenter=true&width=720&lines=Optimizing+Time+and+Space+Complexity+Across+C%2B%2B%2C+C%2C+Java+%26+Python;1%2C800%2B+Commits+of+Disciplined+Algorithmic+Engineering;Building+Systems-Level+Intuition+One+Invariant+at+a+Time" alt="Animated Engineering Tagline" />
+</a>
 
 <br />
 
@@ -10,9 +16,13 @@
 [![Synced via LeetHub](https://img.shields.io/badge/Sync-LeetHub%20Automated-FFA116?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=161B22)](https://leetcode.com/u/MylavaramNagaSai/)
 [![License](https://img.shields.io/github/license/MylavaramNagaSai/leetcode_journey?style=flat-square&color=30363D&labelColor=161B22)](./LICENSE)
 
-<br />
+<br /><br />
 
-*A disciplined, multi-language engineering archive documenting **1,800+ commits** of algorithmic problem solving, runtime optimization, and clean implementation across **C++, C, Java, and Python**.*
+<a href="https://github.com/MylavaramNagaSai">
+  <img src="./assets/bio-card.svg" width="100%" alt="Naga Sai Mylavaram Animated Bio Card" />
+</a>
+
+<br />
 
 [Live Telemetry](#live-leetcode-telemetry) • [Engineering Approach](#engineering-approach) • [Pattern Matrix](#algorithmic-pattern-matrix) • [Repository Architecture](#repository-architecture) • [Local Execution](#local-execution)
 
@@ -73,6 +83,8 @@ Every directory maps 1:1 to its canonical LeetCode problem ID and slug for deter
 
 ~~~text
 leetcode_journey/
+├── assets/
+│   └── bio-card.svg            # Custom animated SVG developer bio
 ├── 0001-two-sum/
 │   ├── README.md               # Problem specification, constraints, and examples
 │   └── 0001-two-sum.cpp        # Optimized source implementation
